@@ -14,24 +14,24 @@ HTML
 
 **em:** denota énfasis. Generalmente se representa con <em>letra cursiva</em>.
 
-**i** en itálica o <i>cursiva</i>
+**i:** en itálica o <i>cursiva</i>
 
-**ins**
+**ins:**
 
-**kbd** indica que el texto se introduce desde el teclado. Se representa usando un tipo de letra de caja fija.
+**kbd:** indica que el texto se introduce desde el teclado. Se representa usando un tipo de letra de caja fija.
 
-**mark**
+**mark:**
 
-**q**
+**q:**
 
-**samp**
+**samp:**
 
-**small**
+**small:**
 
-**sub**
+**sub:**  subíndices en los que el texto está en posición ligeramente <sub>inferior</sub> respecto al texto normal.
 
-**sup**
+**sup:** superíndices en los que el texto está en posición ligeramente<sup> superior</sup> respecto al texto normal
 
-**time**
+**time:**
 
-**var** lugar de una variable, por ejemplo la que se le pasa a un programa. Se representa usando un tipo de letra de caja fija.
+**var:** lugar de una variable, por ejemplo la que se le pasa a un programa. Se representa usando un tipo de letra de caja fija.
