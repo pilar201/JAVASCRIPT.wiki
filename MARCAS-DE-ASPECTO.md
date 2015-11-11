@@ -2,7 +2,7 @@ HTML
 
 3 Marcas de aspecto
 
-b:  etiqueta para poner en negrita
+ **b:**  etiqueta para poner en negrita
 
 cite: indica que el texto es una cita (por ejemplo de un título). Generalmente se representa en cursiva.
 
