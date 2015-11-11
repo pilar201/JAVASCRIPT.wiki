@@ -8,7 +8,7 @@ HTML
 
 **code:** lo marcado es un ejemplo de código dentro del texto. Se representa usando un tipo de letra de caja fija.
 
-**del:** 
+**del:** texto <del>tachado</del>
 
 **dfn:** El texto comprendido dentro es una <dfn>definición</dfn>.
 
