@@ -4,34 +4,34 @@ HTML
 
  **b:**  etiqueta para poner en negrita
 
-cite: indica que el texto es una cita (por ejemplo de un título). Generalmente se representa en cursiva.
+**cite:** indica que el texto es una cita (por ejemplo de un título). Generalmente se representa en cursiva.
 
-code: lo marcado es un ejemplo de código dentro del texto. Se representa usando un tipo de letra de caja fija.
+**code:** lo marcado es un ejemplo de código dentro del texto. Se representa usando un tipo de letra de caja fija.
 
-del: 
+**del:** 
 
-dfn
+**dfn**
 
-em:  denota énfasis. Generalmente se representa con letra cursiva.
+**em: ** denota énfasis. Generalmente se representa con letra cursiva.
 
-i
+**i** en itálica o cursiva
 
-ins
+**ins**
 
-kbd
+**kbd** indica que el texto se introduce desde el teclado. Se representa usando un tipo de letra de caja fija.
 
-mark
+**mark**
 
-q
+**q**
 
-samp
+**samp**
 
-small
+**small**
 
-sub
+**sub**
 
-sup
+**sup**
 
-time
+**time**
 
-var
+**var** lugar de una variable, por ejemplo la que se le pasa a un programa. Se representa usando un tipo de letra de caja fija.
