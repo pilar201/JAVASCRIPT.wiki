@@ -4,13 +4,13 @@ HTML
 
  **b:**  etiqueta para poner en <b>negrita</b>
 
-**cite:** indica que el texto es una cita (por ejemplo de un título).cite`` Generalmente se representa en cursiva.
+**cite:** indica que el texto es una cita (por ejemplo de un título).<cite>`` Generalmente se representa en cursiva.</cite>
 
 **code:** lo marcado es un ejemplo de código dentro del texto. Se representa usando un tipo de letra de caja fija.
 
 **del:** 
 
-**dfn:** El texto comprendido dentro es una definición.
+**dfn:** El texto comprendido dentro es una <dfn>definición</dfn>.
 
 **em: ** denota énfasis. Generalmente se representa con letra cursiva.
 
