@@ -16,7 +16,7 @@ HTML
 
 **i:** en itálica o <i>cursiva</i>
 
-**ins:**
+**ins:** 
 
 **kbd:** indica que el texto se introduce desde el teclado. Se representa usando un tipo de letra de caja fija.
 
