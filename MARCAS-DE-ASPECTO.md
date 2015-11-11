@@ -1,17 +1,18 @@
 HTML
-AnteriorSiguiente
+
 3 Marcas de aspecto
-b
 
-cite
+b:  etiqueta para poner en negrita
 
-code
+cite: indica que el texto es una cita (por ejemplo de un título). Generalmente se representa en cursiva.
 
-del
+code: lo marcado es un ejemplo de código dentro del texto. Se representa usando un tipo de letra de caja fija.
+
+del: 
 
 dfn
 
-em
+em:  denota énfasis. Generalmente se representa con letra cursiva.
 
 i
 
