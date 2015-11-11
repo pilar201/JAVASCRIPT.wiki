@@ -2,7 +2,7 @@ HTML
 
 3 Marcas de aspecto
 
- **b:**  etiqueta para poner en negrita
+ **b:**  etiqueta para poner en <b>negrita</b>
 
 **cite:** indica que el texto es una cita (por ejemplo de un título). Generalmente se representa en cursiva.
 
@@ -10,7 +10,7 @@ HTML
 
 **del:** 
 
-**dfn**
+**dfn:** El texto comprendido dentro es una definición.
 
 **em: ** denota énfasis. Generalmente se representa con letra cursiva.
 
