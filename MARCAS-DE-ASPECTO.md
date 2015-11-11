@@ -12,9 +12,9 @@ HTML
 
 **dfn:** El texto comprendido dentro es una <dfn>definición</dfn>.
 
-**em: ** denota énfasis. Generalmente se representa con letra cursiva.
+**em:** denota énfasis. Generalmente se representa con <em>letra cursiva</em>.
 
-**i** en itálica o cursiva
+**i** en itálica o <i>cursiva</i>
 
 **ins**
 
