@@ -1,3 +1,25 @@
+Las siete fuentes má usadas:
+1- Helvética  <font helvética> helvética </font>
+
+2- Trajan
+
+3- Garamond
+
+4- Futura
+
+5- Bodoni
+
+6- Bickham Script Pro
+
+7- Frutiger
+
+
+
+
+
+
+
+
 HTML
 AnteriorSiguiente
 5 Marcas de fuentes y colores
