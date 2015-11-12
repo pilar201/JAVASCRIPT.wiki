@@ -1,5 +1,6 @@
-Las siete fuentes má usadas:
-1- Helvética  <font helvética> helvética </font>
+Las siete fuentes más usadas:
+
+1- Helvética  
 
 2- Trajan
 
