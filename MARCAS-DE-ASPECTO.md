@@ -1,6 +1,6 @@
 HTML
 
-3 Marcas de aspecto
+<h1>3 Marcas de aspecto
 
  **b:**  etiqueta para poner en <b>negrita</b>
 
