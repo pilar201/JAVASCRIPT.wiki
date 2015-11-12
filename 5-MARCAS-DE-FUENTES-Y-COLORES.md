@@ -1,18 +1,14 @@
-Las siete fuentes más usadas:
+**Serif**
+Georgia, Palatino linotype,Book Angiqua, Times New Roman, Garamond, Rockwell, Bodoni
 
-1- Helvética  
+**Sans Serif**
+Arial, Helvetica, Impact, Lucida Sans Unicode, Tahoma, Verdana, Trebuchet MS
 
-2- Trajan
+  
 
-3- Garamond
 
-4- Futura
 
-5- Bodoni
 
-6- Bickham Script Pro
-
-7- Frutiger
 
 
 
