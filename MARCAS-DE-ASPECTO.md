@@ -20,18 +20,21 @@ HTML
 
 **kbd:** indica que el texto se introduce desde el teclado. Se representa usando un tipo de letra de caja fija.
 
-**mark:**
+**mark:** <mark> es para resaltar texto que es relevante de acuerdo con las circunstancias.
+
 
 **q:**
 
 **samp:**
 
-**small:**
+**small:** <small>presentar la llamada letra pequeña,como impresiones legales, descargos, etc…
 
 **sub:**  subíndices en los que el texto está en posición ligeramente <sub>inferior</sub> respecto al texto normal.
 
 **sup:** superíndices en los que el texto está en posición ligeramente<sup> superior</sup> respecto al texto normal
 
-**time:**
+**time:** nos permite declarar un texto comprensible para humanos y navegadores que representa fecha y hora 
+<time>
+
 
 **var:** lugar de una variable, por ejemplo la que se le pasa a un programa. Se representa usando un tipo de letra de caja fija.
