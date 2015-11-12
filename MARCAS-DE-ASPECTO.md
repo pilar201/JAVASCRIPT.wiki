@@ -25,7 +25,8 @@ HTML
 
 **q:**
 
-**samp:**
+**samp:** Indican cosas que el ordenador debería decir al usuario y viceversa, según un típico concepto de Unix.
+
 
 **small:** <small>presentar la llamada letra pequeña,como impresiones legales, descargos, etc… </small>
 
