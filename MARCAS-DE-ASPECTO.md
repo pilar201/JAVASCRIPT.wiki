@@ -27,7 +27,7 @@ HTML
 
 **samp:**
 
-**small:** <small>presentar la llamada letra pequeña,como impresiones legales, descargos, etc…
+**small:** <small>presentar la llamada letra pequeña,como impresiones legales, descargos, etc… </small>
 
 **sub:**  subíndices en los que el texto está en posición ligeramente <sub>inferior</sub> respecto al texto normal.
 
