@@ -16,7 +16,7 @@ Las siete fuentes más usadas:
 
 
 
-
+![tabla de colores](http://saberespractico.com/wp-content/themes/imagination/Encuadrar%20(colores%20html).jpg)
 
 
 
